@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Just Read",
+  "description": "Clean web pages for distraction-free reading with night mode and font options.",
+  "version": "1.0",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
